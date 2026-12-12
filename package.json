@@ -1,0 +1,12 @@
+{
+  "name": "trpo-lab3-variant12",
+  "version": "1.0.0",
+  "description": "Лабораторная работа №3 по ТРПО. Вариант №12: количество полных дней между двумя датами.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
